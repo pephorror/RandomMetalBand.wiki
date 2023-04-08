@@ -16,4 +16,4 @@ If you want to contribute to this project, you can do it in the following ways:
 - Fork the repository and send a pull request with your changes.
 - Add more options to the menu or more sources of information for the bands.
 
-![Screenshot](https://flic.kr/p/2orShqa)
+![RMBscreenshot](https://user-images.githubusercontent.com/42107571/230694419-e140d096-9e35-41e2-b4e7-83a86a9e613c.jpg)
