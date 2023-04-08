@@ -15,3 +15,5 @@ If you want to contribute to this project, you can do it in the following ways:
 - Report errors or suggest improvements in the Issues section.
 - Fork the repository and send a pull request with your changes.
 - Add more options to the menu or more sources of information for the bands.
+
+![Screenshot](https://flic.kr/p/2orShqa)
