@@ -18,4 +18,4 @@ If you want to contribute to this project, you can do it in the following ways:
 
 ## Screenshot
 
-![RMBscreenshot](https://user-images.githubusercontent.com/42107571/230694419-e140d096-9e35-41e2-b4e7-83a86a9e613c.jpg)
+![RMBscreenshot](https://flic.kr/p/2osbJT2)
