@@ -1,13 +1,8 @@
 Welcome to the RandomMetalBand wiki!
 
 # RandomMetalBand
-This project is a random metal band finder using Python and the website metal-archives.com.
-
-## How to use it
-To use this finder, you need to have Python 3 and the libraries requests, BeautifulSoup and webbrowser installed. You also need to have an internet connection. Then, run the main.py file and choose an option from the menu. The program will show you a random metal band extracted from metal-archives. You can search for it on bandcamp, spotify, youtube and discogs, and save the band information in a csv file.
-
-## How it works
-This finder uses the website metal-archives.com to get the information of the metal bands. The program makes a request to the website to return a random band and extracts the band data using BeautifulSoup. You can add each band to the file 'bands.csv' and create your own database with groups that you liked. The finder also allows you to open the browser with the links to the search results pages for that band on bandcamp, spotify, youtube and discogs using webbrowser.
+Project to discover metal bands using the website metal-archives.com to gather info from bands and search them in bandcamp, youtube, spotify, discogs, lastfm, or open the website of metal-archives for that random band.
+With the lastFM API you can get similar bands to the one you got from m-a. I also added an option to generate charts for the main metal subgenres using the data in lastfm.
 
 ## Contribute
 If you want to contribute to this project, you can do it in the following ways:
@@ -18,4 +13,4 @@ If you want to contribute to this project, you can do it in the following ways:
 
 ## Screenshot
 
-![RMBscreenshot](https://flic.kr/p/2osbJT2)
+![screenshot 28](https://user-images.githubusercontent.com/42107571/230783071-20b402b6-68c9-4674-9818-6761d380df69.jpg)
