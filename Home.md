@@ -13,4 +13,4 @@ If you want to contribute to this project, you can do it in the following ways:
 
 ## Screenshot
 
-![screenshot 28](https://user-images.githubusercontent.com/42107571/230783071-20b402b6-68c9-4674-9818-6761d380df69.jpg)
+![screenshot 29](https://user-images.githubusercontent.com/42107571/230783666-851a6d97-928d-4898-9c38-b6d29773926a.jpg)
